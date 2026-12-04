@@ -1,3 +1,5 @@
+![EdenKey logo](edenkey-logo.jpg)
+
 # EdenKey Billing and Business
 
 ## How you should be billed
