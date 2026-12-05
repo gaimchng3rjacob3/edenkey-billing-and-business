@@ -36,6 +36,13 @@ If a customer cannot understand the bill before they pay it, the bill is not fin
 
 7. **No surprise totals.** The total on the bill is the sum of the lines shown. No hidden fees added after the total.
 
+8. **Treat your customer with respect. Don't make them question their own sanity.**
+   - I don't want to make enemies. I want to correct them, if they care.
+   - The customer knows how much money they had. Don't tell them they were never charged when they were, and don't make them doubt what they saw.
+   - You are holding something that really matters to them and their family — their money and assets, their future, their survival: food, water, pay bills.
+   - God first. Truth. Don't lie to me.
+   - Because my kids — I love them and they need me, because I'm a provider.
+
 ### Example billing statement
 
 See `examples/billing-statement-example.md` for a clear example statement using fictional example numbers only. No real account numbers, no real company names.
