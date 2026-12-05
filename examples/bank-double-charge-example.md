@@ -58,6 +58,29 @@ confusing reversals and transactions — and the math said he was charged twice.
 The bank first denied it. Then, when the money was added up together,
 staff admitted the account had been charged twice.
 
+## Dec 5, 2026 update — the money came back, but the statement still does not show where it came from
+
+- The balance on account ...2524 went back to **$3,829.39** on Dec 5, 2026.
+  - That is the $60.00 ($40.00 + $20.00) put back.
+  - $3,916.80 - $87.41 = $3,829.39
+- All the account holder ever wanted to know was simple:
+  **why was I charged twice?**
+- Instead, the system showed a wild display of reversals that made no sense.
+- The reversals show on the checking account ...0372, but they do not show
+  the money going back into the trust account ...2524:
+  - ADV FROM OVERDRAFT PROTECTION ACCT REV **$47.41**, pending
+  - ADV FROM OVERDRAFT PROTECTION ACCT REV **$67.41**, pending
+  - No matching credit is shown going back into ...2524 in the list shown.
+- The $20.00 from the checking account ...0372 does not show with a plus
+  sign in ...2524 either.
+  - What shows in ...2524 is the opposite: pending $20.00 and $40.00
+    transfers **to** the everyday checking account — money going out,
+    not coming back in.
+  - The only credit from ...0372 shown in ...2524 is +$300.00 on Dec 4.
+- The balance changed, but the transaction that should show where the
+  money came from is not there. That is more confusion from the system,
+  not less.
+
 ## What was wrong with the statement
 
 This is why the EdenKey billing rules exist:
